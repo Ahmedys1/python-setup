@@ -1,1 +1,2 @@
-print("First Edit")
+#اول برنامج لي
+print("Hello, Python")
